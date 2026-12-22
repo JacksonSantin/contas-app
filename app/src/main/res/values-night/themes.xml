@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Contas" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#0F2E25</item>
+    </style>
+</resources>

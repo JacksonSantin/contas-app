@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+# keystore de assinatura fica nos GitHub Secrets (KEYSTORE_BASE64 etc.)
+/keystore/
